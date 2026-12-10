@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [2295-replace-elements-in-an-array](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0205-isomorphic-strings](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0344-reverse-string) |
 | [1903-largest-odd-number-in-string](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## Greedy
