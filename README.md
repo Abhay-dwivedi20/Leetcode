@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0031-next-permutation) |
 | [0344-reverse-string](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0344-reverse-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1903-largest-odd-number-in-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
