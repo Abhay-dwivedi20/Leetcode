@@ -1,35 +1,28 @@
 class Solution {
-    int findMax(vector<int> &nums){
-        int high = INT_MIN;
-        for(int i = 0 ; i< nums.size();i++){
-            if(nums[i]>high) high = nums[i];
+     bool hourcount(vector<int>& bloomday, int mid,int h){
+         long long int hoursum = 0;
+        for(auto &s : bloomday){
+            hoursum+=s/mid; //hour to eat 
+
+            if(s%mid!=0) hoursum++; //if remain add in next hour 
         }
-        return high ; 
-    }
-    long long  EatingSpeed(vector<int> &nums , int mid ){
-        long long  speed = 0;
-        for(int i = 0 ; i<nums.size(); i++){
-            speed+= (nums[i] + mid - 1) / mid;
-        }
-        return speed ; 
+        return hoursum<=h;
     }
 public:
-    int minEatingSpeed(vector<int>& nums, int h) {
-        int high = findMax(nums);
-        int ans = -1 ;
-        int low = 1 ;
+    int minEatingSpeed(vector<int>& piles, int h) {
+        int low = 1;
+        int high = *max_element(piles.begin(),piles.end());
+        int ans = -1;
         while(low<=high){
-            int mid = low + (high-low)/2;
+            int mid = low + (high - low)/2;
 
-            if(EatingSpeed(nums,mid)<=h){
-                ans = mid ;
-                high = mid - 1 ;
-            }
-            else{ 
-                low = mid +1 ;
-            }
+            if(hourcount(piles,mid,h)){
+                    ans = mid;
+                    high = mid -1  ;
+            } 
+            else low = mid + 1;
         }
-        return ans ;
-    
+
+        return ans;
     }
 };
