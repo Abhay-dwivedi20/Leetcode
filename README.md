@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0344-reverse-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0796-rotate-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [3983-subsequence-after-one-replacement](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
