@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1539-kth-missing-positive-number) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0054-spiral-matrix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Simulation
 |  |
 | ------- |
@@ -70,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0118-pascals-triangle](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0118-pascals-triangle) |
 | [0410-split-array-largest-sum](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0410-split-array-largest-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Sorting
 |  |
 | ------- |
