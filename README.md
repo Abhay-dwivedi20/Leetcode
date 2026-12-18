@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0066-plus-one) |
 | [1903-largest-odd-number-in-string](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -206,4 +207,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
