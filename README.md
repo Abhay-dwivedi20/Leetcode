@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1539-kth-missing-positive-number) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0031-next-permutation) |
 | [0344-reverse-string](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0344-reverse-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
@@ -159,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1844-replace-all-digits-with-characters](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1903-largest-odd-number-in-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
