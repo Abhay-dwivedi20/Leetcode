@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0118-pascals-triangle](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -231,9 +232,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0078-subsets) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0907-sum-of-subarray-minimums](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
