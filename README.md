@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2295-replace-elements-in-an-array](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0229-majority-element-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting
 |  |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0229-majority-element-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -179,12 +182,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1903-largest-odd-number-in-string](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [1903-largest-odd-number-in-string](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1903-largest-odd-number-in-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Trie
 |  |
