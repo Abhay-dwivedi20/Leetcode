@@ -12,7 +12,7 @@ public:
         sort(arr.begin(),arr.end());
         int ans = 0 ;
         for(int i = 0 ;i<26 ; i++){
-            if(count<=k) return ans ;
+            if(count<=k) break ;
             while(arr[i]==0) i++;
             ans += arr[i];
             count--;
