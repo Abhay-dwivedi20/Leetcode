@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1903-largest-odd-number-in-string](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1903-largest-odd-number-in-string) |
+| [1922-count-good-numbers](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1922-count-good-numbers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
 |  |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0050-powx-n) |
+| [1922-count-good-numbers](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1922-count-good-numbers) |
 ## Backtracking
 |  |
 | ------- |
