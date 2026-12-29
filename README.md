@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2951-find-the-peaks](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/2951-find-the-peaks) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Sorting
 |  |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0078-subsets) |
 | [0672-bulb-switcher-ii](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Brainteaser
 |  |
 | ------- |
@@ -292,4 +295,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0455-assign-cookies) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
