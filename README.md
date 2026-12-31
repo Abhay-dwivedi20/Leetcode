@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0031-next-permutation) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0344-reverse-string](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0455-assign-cookies) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -335,4 +336,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0493-reverse-pairs) |
+## Linked List
+|  |
+| ------- |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 <!---LeetCode Topics End-->
