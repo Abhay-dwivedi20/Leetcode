@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0066-plus-one) |
 | [0204-count-primes](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0204-count-primes) |
 | [0319-bulb-switcher](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0319-bulb-switcher) |
+| [0507-perfect-number](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0507-perfect-number) |
 | [0672-bulb-switcher-ii](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1903-largest-odd-number-in-string](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1922-count-good-numbers](https://github.com/Abhay-dwivedi20/Leetcode/tree/master/1922-count-good-numbers) |
